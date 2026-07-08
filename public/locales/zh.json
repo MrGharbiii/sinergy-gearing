@@ -1,0 +1,130 @@
+{
+  "brandSubtitle": "重型工业传动工程 • 南京熙能",
+  "nav": {
+    "lookupTool": "尺寸查询",
+    "products": "齿轮箱系列",
+    "specs": "制造能力",
+    "contact": "定制报价",
+    "quoteBtn": "工程咨询"
+  },
+  "hero": {
+    "badge": "南京熙能齿轮技术有限公司 • SINERGY品牌",
+    "title": "坚固工程。重型传动动力。",
+    "subtitle": "南京熙能齿轮技术有限公司专注于高性能硬齿面工业齿轮箱的研发、设计、测绘、优化、非标定制制造、维护及备件供应。",
+    "ctaLookup": "打开尺寸查询工具",
+    "ctaCatalog": "探索产品系列",
+    "stats": {
+      "torque": "120,000+",
+      "torqueLabel": "最大额定扭矩 (Nm)",
+      "efficiency": "98.6%",
+      "efficiencyLabel": "机械效率",
+      "global": "¥44.2M",
+      "globalLabel": "注册资本",
+      "iso": "AGMA 12",
+      "isoLabel": "采用DIN 3990标准"
+    }
+  },
+  "lookup": {
+    "title": "定制齿轮箱尺寸与CAD规格查询",
+    "subtitle": "按扭矩、传动比和精确机械轴尺寸筛选。专为精密重型机械工程匹配而设计。",
+    "filterSeries": "齿轮箱系列",
+    "allSeries": "所有工业系列",
+    "filterMinTorque": "最小扭矩 (Nm)",
+    "filterMaxRatio": "最大传动比 (i)",
+    "filterShaftDia": "轴径 (mm)",
+    "searchPlaceholder": "搜索型号（例如 SG-P800）...",
+    "unitSystem": "单位：",
+    "metric": "公制 (mm / Nm)",
+    "imperial": "英制 (in / lb-ft)",
+    "resultsCount": "齿轮箱配置符合要求",
+    "table": {
+      "model": "型号",
+      "series": "系列类型",
+      "torque": "额定扭矩",
+      "ratio": "传动比范围 (i)",
+      "shaftDia": "输出轴径",
+      "length": "总长度 (L1)",
+      "flange": "法兰直径 (M)",
+      "weight": "单元重量",
+      "cadBlueprint": "CAD与蓝图",
+      "action": "规格"
+    },
+    "noResults": "没有齿轮箱型号符合您的精确尺寸筛选。我们的工程团队可根据特定公差定制加工齿轮箱。",
+    "resetFilters": "重置尺寸筛选",
+    "viewSpecs": "蓝图"
+  },
+  "cadModal": {
+    "title": "技术工程蓝图",
+    "subtitle": "精密2D尺寸示意图与公差验证",
+    "dimsLabel": "关键包络尺寸",
+    "shaftSpec": "输出轴与键槽",
+    "housingSpec": "箱体包络 (W × H)",
+    "flangeSpec": "安装法兰标准",
+    "metallurgy": "齿轮冶金",
+    "metallurgyVal": "渗碳淬火锻造18CrNiMo7-6合金钢 (60 HRC)",
+    "exportPdf": "下载技术规格表 (PDF)",
+    "requestStep": "请求3D CAD (.STEP / .IGES)",
+    "close": "关闭蓝图",
+    "schematicNote": "* 所有尺寸符合DIN 747和AGMA标准。轴公差ISO h6。"
+  },
+  "showcase": {
+    "title": "旗舰工业齿轮箱系列",
+    "subtitle": "熙能硬齿面工业齿轮箱专为冶金、水泥、风电、造纸和工业压缩机而制造。",
+    "seriesNames": {
+      "planetary": "SG-P系列行星减速器",
+      "helical": "SG-H平行轴斜齿轮单元",
+      "bevel": "SG-B直角螺旋伞齿轮",
+      "worm": "SG-W重型蜗轮减速器",
+      "crane": "SG-C起重机起升与卷扬驱动"
+    },
+    "seriesDesc": {
+      "planetary": "紧凑型高扭矩密度行星传动，在3到4个行星齿轮之间优化载荷分配。",
+      "helical": "高效多级平行轴减速器，采用精密磨削齿形，实现静音运行。",
+      "bevel": "坚固的直角驱动，采用克林贝格螺旋伞齿轮，具有最大的冲击载荷阻力。",
+      "worm": "重型青铜钢蜗轮减速器，提供自锁能力和平滑的角功率流动。",
+      "crane": "专用卷筒驱动，采用增强型双轴承设计，可承受极端的钢丝绳径向张力。"
+    },
+    "featuresLabel": "主要机械优势："
+  },
+  "engineering": {
+    "title": "工程标准与制造能力",
+    "subtitle": "符合AGMA Class 12 / DIN 3990的精密齿轮制造，通过ISO 9001:2015质量管理体系认证。",
+    "standards": [
+      {
+        "title": "AGMA Class 12齿轮磨削",
+        "desc": "精密齿形磨削，达到DIN 4-5精度，实现超平滑齿面接触和最小振动。"
+      },
+      {
+        "title": "DIN 3990载荷评定",
+        "desc": "德国标准载荷评定方法，确保重型工业应用的保守安全系数。"
+      },
+      {
+        "title": "ISO 9001:2015认证",
+        "desc": "涵盖设计、制造、检验和售后服务的全面质量管理体系。"
+      },
+      {
+        "title": "DNV-GL海事认证",
+        "desc": "通过海事推进应用认证，具有耐腐蚀箱体和IP68密封。"
+      }
+    ]
+  },
+  "quote": {
+    "title": "直接工程咨询",
+    "subtitle": "我们的工程团队在24小时内审查您的技术规格。提供扭矩要求、工作周期和安装偏好，以获得定制齿轮箱解决方案。",
+    "formName": "您的姓名",
+    "formEmail": "电子邮件地址",
+    "formCompany": "公司名称",
+    "formCountry": "目的国",
+    "formSeries": "齿轮箱系列兴趣",
+    "formTorqueReq": "扭矩与速度要求",
+    "formMessage": "技术规格与说明",
+    "submitBtn": "发送工程咨询",
+    "successTitle": "咨询发送成功",
+    "successDesc": "我们的工程团队已收到您的规格。专家将在24小时内与您联系，讨论定制齿轮箱解决方案。"
+  },
+  "footer": {
+    "desc": "水泥、冶金、海事和橡胶行业的重型工业齿轮箱。AGMA Class 12认证，DNV-GL批准，提供24/7工程支持。",
+    "rights": "© {year} 南京熙能齿轮技术有限公司。保留所有权利。",
+    "headquarters": "江苏省南京市钦音大道168号"
+  }
+}

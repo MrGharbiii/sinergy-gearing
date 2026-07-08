@@ -1,0 +1,130 @@
+{
+  "brandSubtitle": "Heavy-Duty Industrial Transmission Engineering • Nanjing",
+  "nav": {
+    "lookupTool": "Dimension Lookup",
+    "products": "Gearbox Series",
+    "specs": "Manufacturing Capability",
+    "contact": "Custom Quote",
+    "quoteBtn": "Engineer Consultation"
+  },
+  "hero": {
+    "badge": "NANJING SINERGY GEARING TECHNOLOGY • SINERGY BRAND",
+    "title": "Rock-Solid Engineering. Heavy-Duty Transmission Power.",
+    "subtitle": "Nanjing Sinergy Gearing Technology Company Ltd. specializes in the R&D, design, mapping, optimization, non-standard custom manufacturing, maintenance, and spare parts of high-performance hardened-tooth industrial gearboxes.",
+    "ctaLookup": "Open Dimension Lookup Tool",
+    "ctaCatalog": "Explore Product Series",
+    "stats": {
+      "torque": "120,000+",
+      "torqueLabel": "Max Nominal Torque (Nm)",
+      "efficiency": "98.6%",
+      "efficiencyLabel": "Mechanical Efficiency",
+      "global": "¥44.2M",
+      "globalLabel": "Registered Capital",
+      "iso": "AGMA 12",
+      "isoLabel": "DIN 3990 Standards Applied"
+    }
+  },
+  "lookup": {
+    "title": "Custom Gearbox Dimension & CAD Spec Lookup",
+    "subtitle": "Filter by torque, ratio, and exact mechanical shaft dimensions. Designed for precision heavy-duty mechanical engineering matching.",
+    "filterSeries": "Gearbox Series",
+    "allSeries": "All Industrial Series",
+    "filterMinTorque": "Min Torque (Nm)",
+    "filterMaxRatio": "Max Gear Ratio (i)",
+    "filterShaftDia": "Shaft Ø (mm)",
+    "searchPlaceholder": "Search model designation (e.g. SG-P800)...",
+    "unitSystem": "Units:",
+    "metric": "Metric (mm / Nm)",
+    "imperial": "Imperial (in / lb-ft)",
+    "resultsCount": "gearbox configurations matching requirements",
+    "table": {
+      "model": "Model Designation",
+      "series": "Series Type",
+      "torque": "Nominal Torque",
+      "ratio": "Ratio Range (i)",
+      "shaftDia": "Output Shaft Ø",
+      "length": "Total Length (L1)",
+      "flange": "Flange Ø (M)",
+      "weight": "Unit Weight",
+      "cadBlueprint": "CAD & Blueprint",
+      "action": "Specs"
+    },
+    "noResults": "No gearbox models match your exact dimensional filters. Our engineering team custom-machines gearboxes to specific tolerances.",
+    "resetFilters": "Reset Dimensional Filters",
+    "viewSpecs": "Blueprint"
+  },
+  "cadModal": {
+    "title": "Technical Engineering Blueprint",
+    "subtitle": "Precision 2D dimensional schematic & tolerance verification",
+    "dimsLabel": "Critical Envelope Dimensions",
+    "shaftSpec": "Output Shaft & Keyway",
+    "housingSpec": "Housing Envelope (W × H)",
+    "flangeSpec": "Mounting Flange Standard",
+    "metallurgy": "Gear Metallurgy",
+    "metallurgyVal": "Case-Hardened Forged 18CrNiMo7-6 Alloy Steel (60 HRC)",
+    "exportPdf": "Download Technical Spec Sheet (PDF)",
+    "requestStep": "Request 3D CAD (.STEP / .IGES)",
+    "close": "Close Blueprint",
+    "schematicNote": "* All dimensions conform to DIN 747 and AGMA standards. Tolerances ISO h6 on shafts."
+  },
+  "showcase": {
+    "title": "Flagship Industrial Gearbox Series",
+    "subtitle": "Sinergy hardened tooth surface industrial gearboxes built for metallurgy, cement, wind power, paper mills, and industrial compressors.",
+    "seriesNames": {
+      "planetary": "SG-P Series Planetary Reducers",
+      "helical": "SG-H Parallel Shaft Helical Units",
+      "bevel": "SG-B Right-Angle Helical-Bevel",
+      "worm": "SG-W Heavy-Duty Worm Reducers",
+      "crane": "SG-C Crane Hoist & Winch Drives"
+    },
+    "seriesDesc": {
+      "planetary": "Compact high-torque density planetary transmission with optimized load sharing across 3 to 4 planet gears.",
+      "helical": "High-efficiency multi-stage parallel shaft reducers with precision ground profile teeth for silent operation.",
+      "bevel": "Robust right-angle drives featuring Klingelnberg spiral bevel gears for maximum shock load resistance.",
+      "worm": "Severe-duty bronze-steel worm gear reducers providing self-locking capability and smooth angular power flow.",
+      "crane": "Specialized hoist drum drives engineered with reinforced dual bearings for extreme radial wire rope tension."
+    },
+    "featuresLabel": "Key Mechanical Advantages:"
+  },
+  "engineering": {
+    "title": "Engineering Standards & Manufacturing Capability",
+    "subtitle": "AGMA Class 12 / DIN 3990 compliant precision gear manufacturing with ISO 9001:2015 quality management certification.",
+    "standards": [
+      {
+        "title": "AGMA Class 12 Gear Grinding",
+        "desc": "Precision profile grinding achieving DIN 4-5 accuracy for ultra-smooth tooth contact and minimal vibration."
+      },
+      {
+        "title": "DIN 3990 Load Rating",
+        "desc": "German standard load rating methodology ensuring conservative safety factors for heavy industrial applications."
+      },
+      {
+        "title": "ISO 9001:2015 Certified",
+        "desc": "Full quality management system covering design, manufacturing, inspection, and after-sales service."
+      },
+      {
+        "title": "DNV-GL Maritime Approval",
+        "desc": "Certified for marine propulsion applications with corrosion-resistant housing and IP68 sealing."
+      }
+    ]
+  },
+  "quote": {
+    "title": "Direct Engineering Consultation",
+    "subtitle": "Our engineering team reviews your technical specifications within 24 hours. Provide torque requirements, duty cycle, and mounting preferences for custom gearbox solutions.",
+    "formName": "Your Name",
+    "formEmail": "Email Address",
+    "formCompany": "Company Name",
+    "formCountry": "Destination Country",
+    "formSeries": "Gearbox Series Interest",
+    "formTorqueReq": "Torque & Speed Requirements",
+    "formMessage": "Technical Specifications & Notes",
+    "submitBtn": "Transmit Engineering Inquiry",
+    "successTitle": "Inquiry Transmitted Successfully",
+    "successDesc": "Our engineering team has received your specifications. A specialist will contact you within 24 hours to discuss custom gearbox solutions."
+  },
+  "footer": {
+    "desc": "Heavy-duty industrial gearboxes for cement, metallurgy, marine, and rubber industries. AGMA Class 12 certified, DNV-GL approved, with 24/7 engineering support.",
+    "rights": "© {year} Nanjing Sinergy Gearing Technology Co., Ltd. All rights reserved.",
+    "headquarters": "Qinyin Ave 168, Nanjing, Jiangsu Province, China"
+  }
+}
